@@ -14,11 +14,9 @@
 
 # Machine specific
 .idea
-.vscode
 *.code-workspace
 
 # Ignore .env files
-.env
 
 # Ignore .envrc files (used by direnv: https://direnv.net/)
 .envrc
@@ -60,8 +58,10 @@ audio_generations
 
 *.db
 
-# Google OAuth token
-token.json
+# Google OAuth tokens
+gmail_token.json
+calendar_token.json
+gdrive_token.json
 
 .composio.lock
 
@@ -72,14 +72,25 @@ coverage_report
 # JSON files used as testing DB
 agno_json_data/
 
+# Wiki cookbook artifacts
+cookbook/12_context/demo-wiki/
+cookbook/12_context/demo-wiki-web/
+cookbook/12_context/demo-wiki-dual/
+cookbook/12_context/demo-wiki-git/
+
 # AI
 .claude/
 .cursor/
+.conductor/
+.context/
+.codex/
 
 # Private design documents (symlinked)
-specs
-projects
-agno-os
+/specs
+/docs
+/projects
+/agno-os
+/apps
 
 # Private Claude coding session preferences
 CLAUDE_PRIVATE.md
@@ -88,3 +99,5 @@ CLAUDE_PRIVATE.md
 pyrightconfig.json
 .python-version
 CLAUDE_PRIVATE.md
+config.bat
+node_modules
